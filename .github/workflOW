@@ -1,0 +1,18 @@
+ScanBuddy/
+│
+├── .github/
+│   └── workflows/
+│       └── build-apk.yml
+│
+├── app/                       <-- MISSING
+│   ├── build.gradle.kts
+│   └── src/
+│       └── main/
+│           ├── AndroidManifest.xml
+│           ├── java/
+│           └── res/
+│
+├── build.gradle.kts
+├── gradle.properties
+├── settings.gradle.kts
+└── README.md
